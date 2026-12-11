@@ -1,0 +1,102 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "b8ba3e8d803750c49262",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 23000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 23000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo_sensitivity"
+                    }
+                  },
+                  "Property": "pe_multiple"
+                }
+              },
+              "queryRef": "ipo_sensitivity.pe_multiple",
+              "nativeQueryRef": "pe_multiple"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo_sensitivity"
+                    }
+                  },
+                  "Property": "M6 IPO scenario price"
+                }
+              },
+              "queryRef": "ipo_sensitivity.M6 IPO scenario price",
+              "nativeQueryRef": "M6 IPO scenario price"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipo_sensitivity"
+                  }
+                },
+                "Property": "pe_multiple"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Illustrative static earnings price sensitivity'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

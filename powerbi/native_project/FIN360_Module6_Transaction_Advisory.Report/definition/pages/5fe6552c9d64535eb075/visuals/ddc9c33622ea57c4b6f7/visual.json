@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "ddc9c33622ea57c4b6f7",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 29000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 29000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "lbo_path.year",
+              "nativeQueryRef": "year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "ebitda"
+                }
+              },
+              "queryRef": "lbo_path.ebitda",
+              "nativeQueryRef": "ebitda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "interest"
+                }
+              },
+              "queryRef": "lbo_path.interest",
+              "nativeQueryRef": "interest"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "tax"
+                }
+              },
+              "queryRef": "lbo_path.tax",
+              "nativeQueryRef": "tax"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "fcf"
+                }
+              },
+              "queryRef": "lbo_path.fcf",
+              "nativeQueryRef": "fcf"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "repayment"
+                }
+              },
+              "queryRef": "lbo_path.repayment",
+              "nativeQueryRef": "repayment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "closing_debt"
+                }
+              },
+              "queryRef": "lbo_path.closing_debt",
+              "nativeQueryRef": "closing_debt"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "closing_cash"
+                }
+              },
+              "queryRef": "lbo_path.closing_cash",
+              "nativeQueryRef": "closing_cash"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lbo_path"
+                    }
+                  },
+                  "Property": "shortfall"
+                }
+              },
+              "queryRef": "lbo_path.shortfall",
+              "nativeQueryRef": "shortfall"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Debt schedule | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

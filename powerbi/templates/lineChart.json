@@ -1,0 +1,131 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "606e1195e3aa4e68aff9",
+  "position": {
+    "x": 645,
+    "y": 130,
+    "z": 4000,
+    "width": 615,
+    "height": 350,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "efficient_frontier"
+                    }
+                  },
+                  "Property": "strategy"
+                }
+              },
+              "queryRef": "efficient_frontier.strategy",
+              "nativeQueryRef": "strategy",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "efficient_frontier"
+                    }
+                  },
+                  "Property": "Frontier volatility"
+                }
+              },
+              "queryRef": "efficient_frontier.Frontier volatility",
+              "nativeQueryRef": "Frontier volatility"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "efficient_frontier"
+                    }
+                  },
+                  "Property": "Frontier sample volatility"
+                }
+              },
+              "queryRef": "efficient_frontier.Frontier sample volatility",
+              "nativeQueryRef": "Frontier sample volatility"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "efficient_frontier"
+                    }
+                  },
+                  "Property": "Frontier expected return"
+                }
+              },
+              "queryRef": "efficient_frontier.Frontier expected return",
+              "nativeQueryRef": "Frontier expected return"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "efficient_frontier"
+                  }
+                },
+                "Property": "strategy"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Frontier points in target order | model vs sample risk'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

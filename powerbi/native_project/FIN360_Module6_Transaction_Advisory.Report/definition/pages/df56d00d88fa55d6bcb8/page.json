@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "df56d00d88fa55d6bcb8",
+  "displayName": "09 | Due diligence requests and unresolved evidence",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "2dc225e4fe0b56d88d3d",
+  "position": {
+    "x": 20.0,
+    "y": 352,
+    "z": 20000,
+    "width": 1228.0,
+    "height": 348,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "ma.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "cash"
+                }
+              },
+              "queryRef": "ma.cash",
+              "nativeQueryRef": "cash"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "debt"
+                }
+              },
+              "queryRef": "ma.debt",
+              "nativeQueryRef": "debt"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "stock"
+                }
+              },
+              "queryRef": "ma.stock",
+              "nativeQueryRef": "stock"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "recurring_accretion"
+                }
+              },
+              "queryRef": "ma.recurring_accretion",
+              "nativeQueryRef": "recurring_accretion"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "first_year_accretion"
+                }
+              },
+              "queryRef": "ma.first_year_accretion",
+              "nativeQueryRef": "first_year_accretion"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Synthetic buyer | not actual Coromandel financing'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

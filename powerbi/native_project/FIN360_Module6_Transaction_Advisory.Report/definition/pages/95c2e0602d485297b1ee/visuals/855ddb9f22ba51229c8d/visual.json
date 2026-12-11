@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "855ddb9f22ba51229c8d",
+  "position": {
+    "x": 20.0,
+    "y": 12,
+    "z": 17000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "multiple"
+                }
+              },
+              "queryRef": "valuations.multiple",
+              "nativeQueryRef": "multiple"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "M6 Scenario EV"
+                }
+              },
+              "queryRef": "valuations.M6 Scenario EV",
+              "nativeQueryRef": "M6 Scenario EV"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "M6 Scenario equity"
+                }
+              },
+              "queryRef": "valuations.M6 Scenario equity",
+              "nativeQueryRef": "M6 Scenario equity"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "valuations"
+                  }
+                },
+                "Property": "multiple"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sensitivity | INR cr'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

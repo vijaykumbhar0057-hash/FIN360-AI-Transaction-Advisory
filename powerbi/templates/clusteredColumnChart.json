@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "1d8425817cc6494db144",
+  "position": {
+    "x": 20,
+    "y": 130,
+    "z": 3000,
+    "width": 610,
+    "height": 300,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tail_risk"
+                    }
+                  },
+                  "Property": "method"
+                }
+              },
+              "queryRef": "tail_risk.method",
+              "nativeQueryRef": "method",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tail_risk"
+                    }
+                  },
+                  "Property": "VaR 95%"
+                }
+              },
+              "queryRef": "tail_risk.VaR 95%",
+              "nativeQueryRef": "VaR 95%"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tail_risk"
+                    }
+                  },
+                  "Property": "Expected shortfall 95%"
+                }
+              },
+              "queryRef": "tail_risk.Expected shortfall 95%",
+              "nativeQueryRef": "Expected shortfall 95%"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'VaR / ES | loss-positive one-month estimates'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

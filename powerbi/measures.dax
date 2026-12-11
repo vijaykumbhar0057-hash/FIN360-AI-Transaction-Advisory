@@ -1,0 +1,57 @@
+M6 Target revenue = SELECTEDVALUE('history'[revenue])
+
+M6 Operating EBITDA = SELECTEDVALUE('history'[operating_ebitda])
+
+M6 Operating cash flow = SELECTEDVALUE('history'[cfo])
+
+M6 NWC = SELECTEDVALUE('history'[nwc])
+
+M6 Net debt = SELECTEDVALUE('history'[net_debt])
+
+M6 Initial consideration = SELECTEDVALUE('deal'[consideration])
+
+M6 Initial stake = SELECTEDVALUE('deal'[stake])
+
+M6 QoE amount = SELECTEDVALUE('qoe'[amount])
+
+M6 Scenario EV = SELECTEDVALUE('valuations'[enterprise_value])
+
+M6 Scenario equity = SELECTEDVALUE('valuations'[equity_value])
+
+M6 Buyer EPS = SELECTEDVALUE('ma'[base_eps])
+
+M6 Recurring EPS = SELECTEDVALUE('ma'[recurring_eps])
+
+M6 First year EPS = SELECTEDVALUE('ma'[first_year_eps])
+
+M6 IPO scenario price = SELECTEDVALUE('ipo_sensitivity'[implied_price])
+
+M6 LBO debt = SELECTEDVALUE('lbo_path'[closing_debt])
+
+M6 LBO repayment = SELECTEDVALUE('lbo_path'[repayment])
+
+M6 LBO sensitivity IRR = SELECTEDVALUE('lbo_sensitivity'[irr])
+
+M6 FY26 operating EBITDA = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy26_operating_ebitda")
+
+M6 FY26 CFO = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "fy26_cfo")
+
+M6 Goodwill = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "goodwill")
+
+M6 Normalised EBITDA = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "normalised_ebitda")
+
+M6 NWC true-up = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "nwc_trueup")
+
+M6 IPO post equity = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "ipo_post_equity")
+
+M6 IPO dilution = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "ipo_dilution")
+
+M6 LBO IRR = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "lbo_irr")
+
+M6 LBO MOIC = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "lbo_moic")
+
+M6 Checks = COUNTROWS('validation')
+
+M6 Passed checks = CALCULATE(COUNTROWS('validation'), 'validation'[status] = "PASS")
+
+M6 Failed checks = [M6 Checks] - [M6 Passed checks]

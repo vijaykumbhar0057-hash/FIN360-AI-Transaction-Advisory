@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "757b27328cf35030a3d1",
+  "position": {
+    "x": 20.0,
+    "y": 352,
+    "z": 18000,
+    "width": 1228.0,
+    "height": 348,
+    "tabOrder": 18000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "multiple"
+                }
+              },
+              "queryRef": "valuations.multiple",
+              "nativeQueryRef": "multiple"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "normalised_ebitda"
+                }
+              },
+              "queryRef": "valuations.normalised_ebitda",
+              "nativeQueryRef": "normalised_ebitda"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "enterprise_value"
+                }
+              },
+              "queryRef": "valuations.enterprise_value",
+              "nativeQueryRef": "enterprise_value"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "net_debt"
+                }
+              },
+              "queryRef": "valuations.net_debt",
+              "nativeQueryRef": "net_debt"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "debt_like"
+                }
+              },
+              "queryRef": "valuations.debt_like",
+              "nativeQueryRef": "debt_like"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "nwc_trueup"
+                }
+              },
+              "queryRef": "valuations.nwc_trueup",
+              "nativeQueryRef": "nwc_trueup"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "valuations"
+                    }
+                  },
+                  "Property": "equity_value"
+                }
+              },
+              "queryRef": "valuations.equity_value",
+              "nativeQueryRef": "equity_value"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Hypothetical 100% valuation on FY26, not the actual deal'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

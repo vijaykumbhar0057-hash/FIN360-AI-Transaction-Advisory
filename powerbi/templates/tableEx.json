@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "b9e72e823bc24aca9016",
+  "position": {
+    "x": 20,
+    "y": 495,
+    "z": 5000,
+    "width": 1240,
+    "height": 205,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "capital_allocation_line"
+                    }
+                  },
+                  "Property": "risky_weight"
+                }
+              },
+              "queryRef": "capital_allocation_line.risky_weight",
+              "nativeQueryRef": "risky_weight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "capital_allocation_line"
+                    }
+                  },
+                  "Property": "cash_weight"
+                }
+              },
+              "queryRef": "capital_allocation_line.cash_weight",
+              "nativeQueryRef": "cash_weight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "capital_allocation_line"
+                    }
+                  },
+                  "Property": "expected_annual"
+                }
+              },
+              "queryRef": "capital_allocation_line.expected_annual",
+              "nativeQueryRef": "expected_annual"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "capital_allocation_line"
+                    }
+                  },
+                  "Property": "annual_vol"
+                }
+              },
+              "queryRef": "capital_allocation_line.annual_vol",
+              "nativeQueryRef": "annual_vol"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Capital allocation line | hypothetical cash and risky allocation'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

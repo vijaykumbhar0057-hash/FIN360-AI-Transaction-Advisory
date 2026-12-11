@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "4abc24c10fcd52099389",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 9000,
+    "width": 608.0,
+    "height": 575,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "consideration"
+                }
+              },
+              "queryRef": "deal.consideration",
+              "nativeQueryRef": "consideration"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "stake"
+                }
+              },
+              "queryRef": "deal.stake",
+              "nativeQueryRef": "stake"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "implied_price"
+                }
+              },
+              "queryRef": "deal.implied_price",
+              "nativeQueryRef": "implied_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "implied_full_equity"
+                }
+              },
+              "queryRef": "deal.implied_full_equity",
+              "nativeQueryRef": "implied_full_equity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "illustrative_ev"
+                }
+              },
+              "queryRef": "deal.illustrative_ev",
+              "nativeQueryRef": "illustrative_ev"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "ev_sales"
+                }
+              },
+              "queryRef": "deal.ev_sales",
+              "nativeQueryRef": "ev_sales"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "rights_investment"
+                }
+              },
+              "queryRef": "deal.rights_investment",
+              "nativeQueryRef": "rights_investment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "deal"
+                    }
+                  },
+                  "Property": "stake_after"
+                }
+              },
+              "queryRef": "deal.stake_after",
+              "nativeQueryRef": "stake_after"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Disclosed SPA and historical net debt proxy'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

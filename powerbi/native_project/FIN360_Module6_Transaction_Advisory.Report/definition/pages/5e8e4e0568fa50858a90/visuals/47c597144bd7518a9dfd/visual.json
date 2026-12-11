@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "47c597144bd7518a9dfd",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 24000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 24000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "pre_shares"
+                }
+              },
+              "queryRef": "ipo.pre_shares",
+              "nativeQueryRef": "pre_shares"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "fresh_shares"
+                }
+              },
+              "queryRef": "ipo.fresh_shares",
+              "nativeQueryRef": "fresh_shares"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "post_shares"
+                }
+              },
+              "queryRef": "ipo.post_shares",
+              "nativeQueryRef": "post_shares"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "offer_price"
+                }
+              },
+              "queryRef": "ipo.offer_price",
+              "nativeQueryRef": "offer_price"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "gross_proceeds"
+                }
+              },
+              "queryRef": "ipo.gross_proceeds",
+              "nativeQueryRef": "gross_proceeds"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "expenses"
+                }
+              },
+              "queryRef": "ipo.expenses",
+              "nativeQueryRef": "expenses"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "net_proceeds"
+                }
+              },
+              "queryRef": "ipo.net_proceeds",
+              "nativeQueryRef": "net_proceeds"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "pre_pe"
+                }
+              },
+              "queryRef": "ipo.pre_pe",
+              "nativeQueryRef": "pre_pe"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipo"
+                    }
+                  },
+                  "Property": "post_static_pe"
+                }
+              },
+              "queryRef": "ipo.post_static_pe",
+              "nativeQueryRef": "post_static_pe"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Final prospectus terms | INR cr except shares and price'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

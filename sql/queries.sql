@@ -1,0 +1,12 @@
+SELECT period,revenue,operating_ebitda,pat,cfo,cash_after_capex FROM history;
+SELECT period,nwc,gross_debt,net_debt FROM history;
+SELECT * FROM deal;
+SELECT * FROM ppa;
+SELECT * FROM qoe;
+SELECT * FROM nwc;
+SELECT multiple,enterprise_value,equity_value FROM valuations ORDER BY multiple;
+SELECT scenario,recurring_eps,first_year_eps,recurring_accretion FROM ma;
+SELECT * FROM ipo;
+SELECT year,fcf,repayment,closing_debt,shortfall FROM lbo_path ORDER BY year;
+SELECT growth,exit_multiple,irr,moic,status FROM lbo_sensitivity ORDER BY growth,exit_multiple;
+SELECT status,COUNT(*) AS checks FROM validation GROUP BY status;

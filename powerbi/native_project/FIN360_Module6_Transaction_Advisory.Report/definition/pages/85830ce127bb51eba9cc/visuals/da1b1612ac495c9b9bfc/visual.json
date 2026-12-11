@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "da1b1612ac495c9b9bfc",
+  "position": {
+    "x": 640.0,
+    "y": 125,
+    "z": 10000,
+    "width": 608.0,
+    "height": 575,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ppa"
+                    }
+                  },
+                  "Property": "consideration"
+                }
+              },
+              "queryRef": "ppa.consideration",
+              "nativeQueryRef": "consideration"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ppa"
+                    }
+                  },
+                  "Property": "nci_residual"
+                }
+              },
+              "queryRef": "ppa.nci_residual",
+              "nativeQueryRef": "nci_residual"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ppa"
+                    }
+                  },
+                  "Property": "net_assets"
+                }
+              },
+              "queryRef": "ppa.net_assets",
+              "nativeQueryRef": "net_assets"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ppa"
+                    }
+                  },
+                  "Property": "intangibles"
+                }
+              },
+              "queryRef": "ppa.intangibles",
+              "nativeQueryRef": "intangibles"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ppa"
+                    }
+                  },
+                  "Property": "goodwill"
+                }
+              },
+              "queryRef": "ppa.goodwill",
+              "nativeQueryRef": "goodwill"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'PPA | NCI derived as residual'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

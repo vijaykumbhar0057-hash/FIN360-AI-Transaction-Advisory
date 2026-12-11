@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "6666b8773e61539d8e93",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 16000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 16000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "peg"
+                }
+              },
+              "queryRef": "nwc.peg",
+              "nativeQueryRef": "peg"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "reported_closing"
+                }
+              },
+              "queryRef": "nwc.reported_closing",
+              "nativeQueryRef": "reported_closing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "receivable_haircut"
+                }
+              },
+              "queryRef": "nwc.receivable_haircut",
+              "nativeQueryRef": "receivable_haircut"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "inventory_haircut"
+                }
+              },
+              "queryRef": "nwc.inventory_haircut",
+              "nativeQueryRef": "inventory_haircut"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "eligible_closing"
+                }
+              },
+              "queryRef": "nwc.eligible_closing",
+              "nativeQueryRef": "eligible_closing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "nwc"
+                    }
+                  },
+                  "Property": "price_trueup"
+                }
+              },
+              "queryRef": "nwc.price_trueup",
+              "nativeQueryRef": "price_trueup"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Two-point historical peg; hypothetical closing haircuts'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "828974bcf22e5ce097c9",
+  "position": {
+    "x": 20.0,
+    "y": 12,
+    "z": 19000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "ma.scenario",
+              "nativeQueryRef": "scenario"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "M6 Buyer EPS"
+                }
+              },
+              "queryRef": "ma.M6 Buyer EPS",
+              "nativeQueryRef": "M6 Buyer EPS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "M6 Recurring EPS"
+                }
+              },
+              "queryRef": "ma.M6 Recurring EPS",
+              "nativeQueryRef": "M6 Recurring EPS"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ma"
+                    }
+                  },
+                  "Property": "M6 First year EPS"
+                }
+              },
+              "queryRef": "ma.M6 First year EPS",
+              "nativeQueryRef": "M6 First year EPS"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ma"
+                  }
+                },
+                "Property": "scenario"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'EPS by synergy scenario | INR per share'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

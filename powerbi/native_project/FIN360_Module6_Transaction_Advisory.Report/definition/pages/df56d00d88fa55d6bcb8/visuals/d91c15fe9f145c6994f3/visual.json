@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "d91c15fe9f145c6994f3",
+  "position": {
+    "x": 20.0,
+    "y": 12,
+    "z": 30000,
+    "width": 1228.0,
+    "height": 688,
+    "tabOrder": 30000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "diligence"
+                    }
+                  },
+                  "Property": "area"
+                }
+              },
+              "queryRef": "diligence.area",
+              "nativeQueryRef": "area"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "diligence"
+                    }
+                  },
+                  "Property": "observation"
+                }
+              },
+              "queryRef": "diligence.observation",
+              "nativeQueryRef": "observation"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "diligence"
+                    }
+                  },
+                  "Property": "request"
+                }
+              },
+              "queryRef": "diligence.request",
+              "nativeQueryRef": "request"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "diligence"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "diligence.status",
+              "nativeQueryRef": "status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Public-source screening only; request private records'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

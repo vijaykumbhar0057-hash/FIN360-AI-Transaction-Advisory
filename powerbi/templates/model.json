@@ -1,0 +1,17 @@
+{
+  "name": "FIN360_Module3_Asset_Management",
+  "compatibilityLevel": 1550,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [],
+    "relationships": [],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"market\", \"assumptions\", \"covariance\", \"allocations\", \"efficient_frontier\", \"allocation_sensitivity\", \"capital_allocation_line\", \"performance\", \"factor_exposures\", \"tail_risk\", \"stress_tests\", \"fund_comparison\", \"backtest_path\", \"backtest_summary\", \"ml_predictions\", \"ml_summary\", \"validation\"]"
+      }
+    ]
+  }
+}
